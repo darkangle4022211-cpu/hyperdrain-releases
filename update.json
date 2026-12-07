@@ -1,31 +1,31 @@
 {
   "name": "hyperdrain",
   "repo": "darkangle4022211-cpu/hyperdrain-releases",
-  "version": "1.1.0",
-  "tag": "v1.1.0",
-  "changelog": "• Built-in Protected Websites Browser & App Launcher: Edge-to-edge browsing with zero idle RAM/CPU overhead, real site favicons, ad/popup shield, 1-click download link handling, and instant renderer unload.\n• Integrated HyperDrain Extension & Batch ZIP Capture: Native floating video downloader, golden Episode Batch/ZIP capture, and 32-stream engine handoff inside the embedded browser.\n• Download-Only Eco Mode: Suppresses video frame/chunk decoding on CPU and GPU while still sniffing .m3u8/.mpd streams and Batch/ZIP links (toggleable in the browser bar).\n• Smart Domain Takeover & Live Proxy/DPI Bypass Sync: Automatically tracks mirror/domain redirects and manual domain updates, supports one-click Save Domain pinning, and syncs Settings proxy changes (Direct, ByeDPI, SpoofDPI) live with automatic offline fallback.\n\nIf you're facing a problem, feel free to contact the developer:\nEmail: hamza.zafar4022211@gmail.com",
+  "version": "1.2.0",
+  "tag": "v1.2.0",
+  "changelog": "• 15-Day Free Trial & Pro Licensing Gate: Clean 15-day device trial with offline grace verification and hardware-bound licensing.\n• Monthly & Annual SadaPay Checkout: Choose Monthly (Rs. 250 / month) or Annual (Rs. 2,000 / year) directly inside HyperDrain, with bank receipt slip upload and automated receipt screening.\n• Fixed Pinned Header Navigation: Keeps the HyperDrain PRO home tab pinned while allowing smooth horizontal tab scrolling.\n• Discover & UI Refinement: Streamlined Discover tabs, reliable auto-updater assets (.deb, .tar.gz, AppImage), and stability improvements.\n\nIf you're facing a problem, feel free to contact the developer:\nEmail: hamza.zafar4022211@gmail.com",
   "support": {
     "message": "If you're facing a problem, feel free to contact the developer:",
     "email": "hamza.zafar4022211@gmail.com"
   },
   "platforms": {
     "linux-deb-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.1.0/hyperdrain_1.1.0_amd64.deb",
-      "sha256": "bd0bac58fa5e3ed666b6939d39e3c9822a1e0d97781313878c3ff1b7afb46a79",
-      "size": 129628140,
-      "filename": "hyperdrain_1.1.0_amd64.deb"
+      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.2.0/hyperdrain_1.2.0_amd64.deb",
+      "sha256": "1437d34ce758a2b1a144734dd6f496f1bfb9fb7ff04905cea1f920c378a64c85",
+      "size": 129693756,
+      "filename": "hyperdrain_1.2.0_amd64.deb"
     },
     "linux-tar-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.1.0/hyperdrain-1.1.0-linux-x64.tar.gz",
-      "sha256": "2a1ccb3c9e3aeaf43b2f6cc941f11c6bee5662d65abd66013ecbe17782d5e0bb",
-      "size": 208594682,
-      "filename": "hyperdrain-1.1.0-linux-x64.tar.gz"
+      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.2.0/hyperdrain-1.2.0-linux-x64.tar.gz",
+      "sha256": "f875eabad02942b1fe607df91cbd03bd4c262672bf9cb2bf2cd94665af4c42e3",
+      "size": 202829048,
+      "filename": "hyperdrain-1.2.0-linux-x64.tar.gz"
     },
     "windows-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.1.0/HyperDrain-Setup-1.1.0.exe",
+      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.2.0/HyperDrain-Setup-1.2.0.exe",
       "sha256": "",
       "size": 0,
-      "filename": "HyperDrain-Setup-1.1.0.exe"
+      "filename": "HyperDrain-Setup-1.2.0.exe"
     }
   }
 }
