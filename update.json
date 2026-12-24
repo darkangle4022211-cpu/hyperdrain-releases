@@ -1,37 +1,19 @@
 {
   "name": "hyperdrain",
   "repo": "darkangle4022211-cpu/hyperdrain-releases",
-  "version": "1.3.1",
-  "tag": "v1.3.1",
-  "changelog": "HyperDrain 1.3.1\n\n- Fix stalled browser-relayed downloads by matching parallel workers to relay capacity.\n- Allow sufficient time for relay responses before retrying stalled downloads.\n- Reconnect resumed downloads to the current local relay after an app restart.\n- Include the current desktop download, audio selection, and episode-selection fixes.\n- Update installation packages and verified update metadata.\n\nThe separate experimental cloud Link Library is not integrated into this desktop release.\n",
+  "version": "1.3.2",
+  "tag": "v1.3.2",
+  "changelog": "HyperDrain 1.3.2\n\n- Detect updates every minute and when returning to the app window.\n- Show manual update-check results without waiting for the installer download.\n- Retry failed installer segments individually and avoid redundant transfers.\n- Allow 32 download workers through the browser relay instead of limiting them to 8.\n- Preserve installer checksum verification and the previous timeout and retry protections.",
   "support": {
     "message": "If you're facing a problem, feel free to contact the developer:",
     "email": "hamza.zafar4022211@gmail.com"
   },
   "platforms": {
     "linux-appimage-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.1/HyperDrain-1.3.1.AppImage",
-      "sha256": "0fb20f0e7c26c75391a878691f08c2e6bf4a781fc213d35e309fdfe298661f16",
-      "size": 279576552,
-      "filename": "HyperDrain-1.3.1.AppImage"
-    },
-    "linux-deb-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.1/hyperdrain_1.3.1_amd64.deb",
-      "sha256": "191020dbfc17fc9fb9b5c5c289e4f5315009abc05486474fbe79e64acfd218bd",
-      "size": 210519536,
-      "filename": "hyperdrain_1.3.1_amd64.deb"
-    },
-    "linux-tar-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.1/hyperdrain-1.3.1-linux-x64.tar.gz",
-      "sha256": "1b9e46d5c1c54e10b688e378d936df931635d6240474080ab5cdd193d2fdc87e",
-      "size": 307435531,
-      "filename": "hyperdrain-1.3.1-linux-x64.tar.gz"
-    },
-    "windows-x64": {
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.1/HyperDrain-Setup-1.3.1.exe",
-      "sha256": "03f2390224ee5672283df6f196719b9198e17f1d1e9878047580428695f0293d",
-      "size": 184134133,
-      "filename": "HyperDrain-Setup-1.3.1.exe"
+      "filename": "HyperDrain-1.3.2.AppImage",
+      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.2/HyperDrain-1.3.2.AppImage",
+      "size": 279637992,
+      "sha256": "1924c4f1debc236737cf753769457ded67cf1d3701f341b28c158fbff7ffe33f"
     }
   }
 }
