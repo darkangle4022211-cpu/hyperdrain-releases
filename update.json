@@ -1,19 +1,19 @@
 {
   "name": "hyperdrain",
   "repo": "darkangle4022211-cpu/hyperdrain-releases",
-  "version": "1.3.3",
-  "tag": "v1.3.3",
-  "changelog": "HyperDrain 1.3.3 \u2014 Linux AppImage\n\n- Compare the latest-release and raw update feeds so a stale result cannot hide a newer version.\n- Retain automatic checks while the app is open and when returning to its window.\n- Download large installers using up to 16 workers sharing 4 MiB chunks, so fast workers keep working and failed chunks retry individually.\n- Preserve SHA-256 installer verification, safe single-stream fallback, and the existing 32-stream media downloader.\n\nTransfer speed still depends on the connection and download host.",
+  "version": "1.3.4",
+  "tag": "v1.3.4",
+  "changelog": "HyperDrain 1.3.4 — Linux AppImage\n\n- Accurate HLS and batch download size estimation using evenly spaced segment probing and byte-range detection.\n- Monotonic progress tracking near completion and zero-start progress for Season ZIP downloads.\n- Automatic recovery for transient stream/connection errors without stalling or resetting saved progress.\n- Cancellable movie/site searches and Link Library integration with quality, language, and cinema-print detection.\n- Bundled HyperDrain Admin Resolver extension (extension-admin/) and improved engine health probing.",
   "support": {
     "message": "If you're facing a problem, feel free to contact the developer:",
     "email": "hamza.zafar4022211@gmail.com"
   },
   "platforms": {
     "linux-appimage-x64": {
-      "filename": "HyperDrain-1.3.3.AppImage",
-      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.3/HyperDrain-1.3.3.AppImage",
-      "size": 279637992,
-      "sha256": "7a7f17e69d5fc050a832afd23eb03f10a25d3abf39daa6cbd2133c690a4c066c"
+      "filename": "HyperDrain-1.3.4.AppImage",
+      "url": "https://github.com/darkangle4022211-cpu/hyperdrain-releases/releases/download/v1.3.4/HyperDrain-1.3.4.AppImage",
+      "size": 159682536,
+      "sha256": "cef48ea6c3215e8e2032f9fcd24bb53a020cf163617a0d6896094fb761f205a2"
     }
   }
 }
